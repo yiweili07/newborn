@@ -2,7 +2,7 @@
 
 Click a link below to download the ZIP file.
 
-- [Study 1 (adults) — ZIP, 621.8 MiB](https://media.githubusercontent.com/media/yiweili07/newborn/main/ERP%20epochs%20-%20adults%20%28Stduy1%29.zip)
+- [studies 1-2 (adults) — ZIP, 621.8 MiB](https://media.githubusercontent.com/media/yiweili07/newborn/main/ERP%20epochs%20-%20adults%20%28Stduy1-2%29.zip)
 - [Studies 1–2 — ZIP, 670.8 MiB](https://media.githubusercontent.com/media/yiweili07/newborn/main/ERP%20epochs%20%28Studies%201-2%29.zip)
 - [Studies 3–4 — ZIP, 447.6 MiB](https://media.githubusercontent.com/media/yiweili07/newborn/main/ERP%20epochs%20%28Studies%203-4%29.zip)
 
